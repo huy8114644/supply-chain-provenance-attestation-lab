@@ -1,6 +1,6 @@
 PYTHON ?= python3
 
-.PHONY: help setup lint test demo tamper-test verify-cosign clean
+.PHONY: help setup check lint test demo tamper-test verify-cosign clean
 
 help:
 	@printf '%s\n' \
@@ -14,6 +14,8 @@ help:
 
 setup:
 	$(PYTHON) -m pip install -e '.[test]'
+
+check: lint test demo tamper-test
 
 lint:
 	$(PYTHON) -m compileall -q supply_chain_lab scripts tests
