@@ -1,0 +1,8 @@
+{
+  "_type": "https://in-toto.io/Statement/v1",
+  "subject": [{"name": "fixtures/artifact.txt", "digest": {"sha256": "d7e539a2c202ce446cdbae41647ee2d969035e33a919e1151ca6250116299441"}}],
+  "predicateType": "https://slsa.dev/provenance/v1",
+  "predicate": {"buildType": "https://example.invalid/build/local", "invocation": {"parameters": {"target": "fixtures/artifact.txt"}}},
+  "builder": {"id": "https://github.com/huy8114644/supply-chain-provenance-attestation-lab/.github/workflows/release.yml@refs/heads/main"},
+  "materials": [{"uri": "git+https://github.com/huy8114644/supply-chain-provenance-attestation-lab@main", "digest": {"sha1": "fixture-source"}}]
+}

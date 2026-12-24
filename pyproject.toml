@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "supply-chain-provenance-attestation-lab"
+version = "0.1.0"
+description = "A local evidence lab for artifact digests, SBOMs, provenance and signature policy"
+requires-python = ">=3.11"
+dependencies = ["cryptography>=42,<45"]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<10"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.setuptools]
+packages = ["supply_chain_lab"]

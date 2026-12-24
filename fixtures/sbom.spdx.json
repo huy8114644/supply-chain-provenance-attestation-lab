@@ -1,0 +1,11 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "local-fixture-sbom",
+  "documentNamespace": "https://example.invalid/supply-chain-lab/d7e539a2c202ce446cdbae41647ee2d969035e33a919e1151ca6250116299441",
+  "creationInfo": {"created": "2026-01-01T00:00:00Z", "creators": ["Tool: fixture-generator"]},
+  "packages": [{"SPDXID": "SPDXRef-Package-sample", "name": "sample-artifact", "versionInfo": "local-fixture-v1", "downloadLocation": "NOASSERTION"}],
+  "relationships": [{"spdxElementId": "SPDXRef-DOCUMENT", "relationshipType": "DESCRIBES", "relatedSpdxElement": "SPDXRef-Package-sample"}],
+  "subject": [{"name": "fixtures/artifact.txt", "digest": {"sha256": "d7e539a2c202ce446cdbae41647ee2d969035e33a919e1151ca6250116299441"}}]
+}

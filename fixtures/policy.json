@@ -1,0 +1,6 @@
+{
+  "name": "local-supply-chain-policy-v1",
+  "artifact_sha256": "d7e539a2c202ce446cdbae41647ee2d969035e33a919e1151ca6250116299441",
+  "trusted_builder": "https://github.com/huy8114644/supply-chain-provenance-attestation-lab/.github/workflows/release.yml@refs/heads/main",
+  "required_predicate_type": "https://slsa.dev/provenance/v1"
+}

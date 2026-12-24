@@ -1,0 +1,2 @@
+Cortex supply-chain lab sample artifact
+build_id=local-fixture-v1
