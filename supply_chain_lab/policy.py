@@ -81,6 +81,9 @@ def verify_evidence(
     for label, document in (("sbom", sbom_doc), ("provenance", provenance_doc)):
         if _subject_digest(document, label) != artifact_digest:
             raise VerificationError(f"{label} subject does not bind to artifact digest")
+    expected_predicate = _require(policy_doc, "required_predicate_type")
+    if provenance_doc.get("predicateType") != expected_predicate:
+        raise VerificationError("provenance predicate type is not allowed")
     expected_builder = _require(policy_doc, "trusted_builder")
     builder = provenance_doc.get("builder", {}).get("id")
     if builder != expected_builder:

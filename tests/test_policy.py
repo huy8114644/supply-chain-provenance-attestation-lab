@@ -69,3 +69,12 @@ def test_wrong_subject_digest_is_rejected(tmp_path: Path) -> None:
     paths["sbom"] = altered
     with pytest.raises(VerificationError, match="sbom subject"):
         verify_evidence(**paths)
+
+
+def test_wrong_predicate_type_is_rejected(tmp_path: Path) -> None:
+    paths = bundle(tmp_path)
+    document = json.loads(paths["provenance"].read_text())
+    document["predicateType"] = "https://attacker.invalid/predicate"
+    paths["provenance"].write_text(json.dumps(document))
+    with pytest.raises(VerificationError, match="predicate type"):
+        verify_evidence(**paths)
