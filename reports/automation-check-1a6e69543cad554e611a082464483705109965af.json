@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "evidence_type": "local_validation",
+  "status": "passed",
+  "synthetic": false,
+  "checked_at": "2026-12-27T16:30:01Z",
+  "date": "2026-12-27",
+  "repository": "supply-chain-provenance-attestation-lab",
+  "source_commit": "1a6e69543cad554e611a082464483705109965af",
+  "tool": "make check",
+  "command": "make check",
+  "exit_code": 0,
+  "duration_ms": 3977,
+  "output_sha256": "98d564d203248e435e4c0b9910b945f3d033012fd71b84851707791b5e2c2c91",
+  "output_excerpt": "python3 -m compileall -q supply_chain_lab scripts tests\nruff not installed; compile check passed\npython3 -m pytest\n........                                                                 [100%]\n8 passed in 0.17s\nPYTHONPATH=. python3 scripts/demo.py\n{\n  \"status\": \"verified\",\n  \"artifact_sha256\": \"d7e539a2c202ce446cdbae41647ee2d969035e33a919e1151ca6250116299441\",\n  \"builder\": \"https://github.com/huy8114644/supply-chain-provenance-attestation-lab/.github/workflows/release.yml@refs/heads/main\",\n  \"material_count\": 1,\n  \"policy\": \"local-supply-chain-policy-v1\"\n}\nPYTHONPATH=. python3 scripts/tamper_test.py\n{\n  \"status\": \"verified\",\n  \"artifact_sha256\": \"d7e539a2c202ce446cdbae41647ee2d969035e33a919e1151ca6250116299441\",\n  \"builder\": \"https://github.com/huy8114644/supply-chain-provenance-attestation-lab/.github/workflows/release.yml@refs/heads/main\",\n  \"material_count\": 1,\n  \"policy\": \"local-supply-chain-policy-v1\"\n}\ntampered artifact rejected: artifact digest mismatch: expected d7e539a2c202ce446cdbae41647ee2d969035e33a919e1151ca6250116299441, got 95b63704528b213cd5b4bb4668a6223970644304ab6c1b51c8e890a9e1ada6db\nunsigned artifact rejected: detached signature verification failed\ntampered provenance rejected: untrusted builder: 'https://attacker.invalid/builder'",
+  "limitations": [
+    "Local validation only",
+    "GitHub CI, deployment, cloud state and runtime remediation are not asserted"
+  ]
+}
