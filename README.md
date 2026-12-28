@@ -1,6 +1,9 @@
-# Supply-chain Provenance and Attestation Lab
+# Supply-chain Provenance & AI/ML-BOM Attestation Lab
 
-A local, evidence-driven lab for binding an artifact digest to an SBOM, SLSA-style provenance statement and a detached signature. It demonstrates the verification boundary that a production registry or admission controller must enforce before deployment.
+[![CI](https://github.com/huy8114644/supply-chain-provenance-attestation-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/huy8114644/supply-chain-provenance-attestation-lab/actions/workflows/ci.yml)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/huy8114644/supply-chain-provenance-attestation-lab/badge)](https://scorecard.dev/viewer/?uri=github.com/huy8114644/supply-chain-provenance-attestation-lab)
+
+An evidence-driven **Software + AI/ML Supply-Chain Security** lab for binding artifact digests to SPDX SBOMs, SLSA-style provenance, detached Ed25519 signatures, **CycloneDX 1.6 AI/ML-BOM (`machine-learning-model`)** weight & license policies, and **static Python Pickle RCE opcode detection** (`supply_chain_lab/ml_bom.py` using zero-execution `pickletools.genops`).
 
 The repository is deliberately self-contained. `fixtures/` contains a deterministic sample artifact, SPDX-like SBOM and in-toto Statement. `supply_chain_lab/` verifies the subject digest, trusted builder, required materials and Ed25519 signature over canonical provenance JSON. `scripts/demo.py` creates an ephemeral key and evidence bundle under the ignored `evidence/local/` directory.
 
